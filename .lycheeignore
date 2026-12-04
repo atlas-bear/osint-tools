@@ -38,3 +38,8 @@ https://cgmix.uscg.mil
 # Intermittent 500s and 403s to GitHub-hosted runners; both open normally in a browser.
 https://www.operations.amsa.gov.au
 https://liveuamap.com
+# Redirects automated clients to /crawler-detected (404) via BrowserGate; opens in a browser.
+https://phantom.labs.jamessawyer.co.uk
+# Return 403 to GitHub-hosted runners; open normally in a browser.
+https://press.spglobal.com
+https://www.uktech.news
